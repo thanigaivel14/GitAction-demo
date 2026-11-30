@@ -1,0 +1,14 @@
+name: Hello-world
+on: workflow_dispatch
+jobs:
+  first:
+    runs-on: ubuntu-latest
+    steps:
+    - name: first-step
+      run: echo "job one completed"
+  second:
+    runs-on: ubuntu-latest
+    needs: first   # to run the job in sequence
+    steps:
+    - name: first-step
+      run: echo "job second completed"
