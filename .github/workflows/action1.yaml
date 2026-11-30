@@ -1,0 +1,10 @@
+name: action_demo
+on: push
+jobs:
+  action1:
+    runs-on: ubuntu-latest
+    steps:
+    - name: checkout action demo
+      uses: actions/checkout@v4
+    - name: print index.html
+      run: cat index.html
