@@ -1,4 +1,4 @@
-name: branch-Trigger
+name: pull_request-Trigger
 on: 
   pull_request:
     branches:
