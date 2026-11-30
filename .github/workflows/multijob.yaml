@@ -1,4 +1,4 @@
-name: Hello-world
+name: multijob
 on: workflow_dispatch
 jobs:
   first:
