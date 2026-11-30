@@ -1,0 +1,11 @@
+name: branch-Trigger
+on: 
+  pull_request:
+    branches:
+      - main
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Hello
+      run: echo "job trigger by pull request event"
