@@ -1,0 +1,11 @@
+name: Event-Trigger
+on: 
+  push:
+    branches:
+      - main
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Hello
+      run: echo "job trigger by push event"
