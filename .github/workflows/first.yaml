@@ -6,3 +6,4 @@ jobs:
     steps:
     - name: Hello
       run: echo "hello world by git action"
+      run: mkdir demo
