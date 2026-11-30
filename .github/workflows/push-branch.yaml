@@ -1,4 +1,4 @@
-name: Event-Trigger
+name: branch-Trigger
 on: 
   push:
     branches:
