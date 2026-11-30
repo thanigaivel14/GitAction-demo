@@ -1,0 +1,13 @@
+name: variable_demo
+on: push
+jobs:
+  variable-job:
+    runs-on: ubuntu-latest
+    steps:
+    - name: print_variable
+      run:  echo " the value of the stored variable is {{vars.VAR1}}"
+  secretes-job:
+    runs-on: ubuntu-latest
+    steps:
+    - name: print_secrete
+      run : echo " the secret is {{secrets.SECRET_VAR}}"
