@@ -6,6 +6,6 @@ jobs:
     steps:
     - name: first-steps
       id: step1
-      run : echo "output=output from step 1"
+      run : echo "output=output from step 1" >> $GITHUB_OUTPUT
     - name: second-step
       run : echo "${{steps.step1.outputs.output}}"
