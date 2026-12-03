@@ -2,7 +2,7 @@ name: dockerImageCreation
 on: push
 jobs:
   imagecreation:
-    if: github_ref_name == 'main'
+    if: github.ref_name == 'main'
     runs-on: ubuntu-latest
     steps:
     - name: checkout-code
