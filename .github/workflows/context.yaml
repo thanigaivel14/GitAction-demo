@@ -1,0 +1,7 @@
+name: context_variable
+jobs:
+  context_variable:
+    runs-on: ubuntu-latest
+    steps:
+    - name: first-steps
+      run : echo "the workflow intial by ${{ github.actor}}"
