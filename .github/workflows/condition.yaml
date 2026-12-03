@@ -1,8 +1,7 @@
 name: condition
 on: 
   push:
-  - main
-  - dev
+    branches: ['main','dev']
 jobs:
   job1:
     runs-on: ubuntu-latest
