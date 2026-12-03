@@ -1,10 +1,5 @@
 name: dockerImageCreation
 on: push
-inputs:
-  version:
-    description: version of the image
-    required: true
-    default: latest
 jobs:
   imagecreation:
     if: github_ref_name == 'main'
@@ -13,6 +8,6 @@ jobs:
     - name: checkout-code
       uses: actions/checkout@v4
     - name: docker-build
-      run: docker built . -t thanigai14/static:${{inputs.version}}
+      run: docker built . -t thanigai14/static:${{vars.VERSION}}
 
     
