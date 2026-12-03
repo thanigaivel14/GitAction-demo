@@ -9,5 +9,17 @@ jobs:
       uses: actions/checkout@v4
     - name: docker-build
       run: docker build -t thanigai14/static:${{vars.VERSION}} .
+    - name: docker-login
+      run: |
+        echo "${{ secrets.DOCKER_TOKEN}}" | docker login \
+          -u "${{secrets.DOCKER_USERNAME}}" \
+          --password-stdin
+    - name: image-push
+      run: |
+        docker push thanigai14/static:${{vars.VERSION}}
+    - name: logout
+      if: always()
+      run: docker logout
+
 
     
