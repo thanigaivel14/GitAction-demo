@@ -1,0 +1,14 @@
+name: condition
+on: 
+  push:
+  - main
+  - dev
+jobs:
+  job1:
+    runs-on: ubuntu-latest
+    steps:
+    - name: step1
+      if: github.ref =='refs/heads/main'
+      run: echo " this step only run for main branch"
+    - name: step2
+      run: echo "this will run always"
