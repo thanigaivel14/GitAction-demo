@@ -8,6 +8,6 @@ jobs:
     - name: checkout-code
       uses: actions/checkout@v4
     - name: docker-build
-      run: docker built . -t thanigai14/static:${{vars.VERSION}}
+      run: docker built -t thanigai14/static:${{vars.VERSION}} .
 
     
