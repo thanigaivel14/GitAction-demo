@@ -1,0 +1,11 @@
+name: output
+on: push
+jobs:
+  output_demo:
+    runs-on: ubuntu-latest
+    steps:
+    - name: first-steps
+      id: step1
+      run : echo "output=output from step 1"
+    - name: second-step
+      run : echo "${{steps.step1.outputs.output}}"
