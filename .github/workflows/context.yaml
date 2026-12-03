@@ -1,4 +1,5 @@
 name: context_variable
+on: push
 jobs:
   context_variable:
     runs-on: ubuntu-latest
